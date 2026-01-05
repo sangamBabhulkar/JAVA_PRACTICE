@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+
+	<h2>Login</h2>
+
+   <form action="#" method="post">
+
+        <label>Username:</label><br>
+        <input type="text" name="username" required><br><br>
+        
+        <label>Password:</label><br>
+        <input type="password" name="password" required><br><br>
+        
+        <label>Color:</label><br>
+        <input type="checkbox" name="color" value="red"> red<br>
+        <input type="checkbox" name="color" value="blue"> blue<br>
+        <input type="checkbox" name="color" value="yellow"> yellow<br><br>
+        
+        <label>Gender:</label><br>
+        <input type="checkbox" name="Gender" value="male"> male<br>
+        <input type="checkbox" name="female" value="female"> female<br>
+        <input type="checkbox" name="other" value="other"> other<br><br>
+        
+        <label>Choose Browser:</label><br>
+        <input list="browserList" name="browser">
+        <datalist id="browserList">
+            <option value="Chrome">
+            <option value="Firefox">
+            <option value="Edge">
+            <option value="Safari">
+        </datalist><br><br>
+
+         <input type="radio" name="agree" value="yes">
+        <label>I agree</label><br><br>
+        
+         <input type="submit" value="Submit">
+        
+
+
+    </form>
+	
+</body>
+</html>

@@ -1,0 +1,15 @@
+package tester;
+
+import java.util.Scanner;
+
+import dao.EmployeeDaoImpl;
+
+public class GetEmployeeDetailsTest {
+	public static void main(String args[])
+	{
+		try(Scanner sc = new Scanner(System.in)){
+			//creating single turn DAO class instance
+			EmployeeDaoImpl e = new EmployeeDaoImpl();
+		}
+	}
+}

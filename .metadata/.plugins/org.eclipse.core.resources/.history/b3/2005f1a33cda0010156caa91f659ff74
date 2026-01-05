@@ -1,0 +1,25 @@
+package dao;
+
+import java.sql.CallableStatement;
+import java.sql.Connection;
+import java.sql.SQLException;
+
+public class BankAccountDaoImpl implements IBankAccountDao {
+	//state
+	private Connection con;
+	private CallableStatement cs;
+	
+	//logic for executing exactlly once
+	public  BankAccountDaoImpl()
+	{
+		//get connection from dbutils
+		
+	}
+	
+	@Override
+	public String transferFunds(int srcId, int dsetId, double amt) throws SQLException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

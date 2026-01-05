@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><project-modules id="moduleCoreId" project-version="1.5.0">
+    <wb-module deploy-name="Html_to_servlet_communication_using_form">
+        <property name="context-root" value="Html_to_servlet_communication_using_form"/>
+        <property name="java-output-path" value="/Html_to_servlet_communication_using_form/build/classes"/>
+    </wb-module>
+</project-modules>

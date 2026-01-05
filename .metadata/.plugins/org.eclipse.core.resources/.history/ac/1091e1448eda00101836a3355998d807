@@ -1,0 +1,27 @@
+package dao;
+
+import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+import static utils.DBUtils.getConnection;
+import pojo.Student;
+
+public class EmployeeDaoImpl implements IEmployeeDAO {
+	private Connection con;
+	private PreparedStatement ps1;
+
+	 EmployeeDaoImpl() throws SQLException
+	 {
+		 con=getConnection();
+		 String sql1="insert into student values(default,?,?,?,?,?)";
+		 ps1=con.prepareStatement(sql1);
+	 }
+	
+	
+	@Override
+	public String addStudentDetails(Student e) throws SQLException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

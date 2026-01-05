@@ -1,0 +1,25 @@
+package dao;
+
+import java.sql.Connection;
+import java.sql.SQLException;
+import java.util.List;
+import static utils.DBUtils.getConnection;
+
+import pojo.Employee;
+
+public class EmployeeDaoImpl implements IEmployeeDAO {
+	
+	private Connection con;//state
+	public EmployeeDaoImpl () throws SQLException
+	{
+		//get Connection from DBUtils
+		con=getConnection();
+	}
+
+	@Override
+	public List<Employee> getEmployeeDetails(String deptid, String begindate, String endDate) throws SQLException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

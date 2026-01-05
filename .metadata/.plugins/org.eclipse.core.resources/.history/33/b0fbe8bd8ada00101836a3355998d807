@@ -1,0 +1,10 @@
+package pojo;
+
+public class Student {
+		private int stuid;
+		private String name;
+		private String addr;
+		private double salary;
+		private doub
+		
+}

@@ -1,0 +1,59 @@
+package dao;
+
+import java.sql.Connection;
+import java.sql.Date;
+import java.sql.PreparedStatement;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.List;
+import static utils.DBUtils.getConnection;
+
+import pojo.Employee;
+
+public class EmployeeDaoImpl implements IEmployeeDAO {
+	
+	private Connection con;//state
+	private PreparedStatement ps;
+	//constructor will be invoke exactly once by main()
+	public EmployeeDaoImpl () throws SQLException
+	{
+		//get Connection from DBUtils
+		con=getConnection();
+		String sql="select empid,name,salary,join_date from my_emp  where deptid=? and join_date between ? and ?";
+		ps=con.prepareStatement(sql);
+		System.out.println("emp dao created");
+	}
+
+	@Override
+	public List<Employee> getEmployeeDetails(String deptid, String beginDate, String endDate) throws SQLException {
+		
+		//creating empty arraylist
+		List<Employee> l = new ArrayList<>();
+		//set in params
+		ps.setString(1, deptid);
+		ps.setDate(2, Date.valueOf(beginDate));
+		ps.setDate(3, Date.valueOf( endDate));
+		
+		try(ResultSet rs = ps.executeQuery()){
+			while(rs.next()) {
+				l.add(new Employee (rs.getInt(1),rs.getString(2),rs.getDouble(3),rs.getDate(4)));
+			}
+		
+		return l;
+		}
+	}
+	public void close() throws SQLException {
+		if(ps!=null)
+			ps.close();
+		if(con!=null)
+			con.close();
+		System.out.println("emp dao layer closed");
+	}
+
+	@Override
+	public String addEmployeeDetails(Employee e) throws SQLException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+}

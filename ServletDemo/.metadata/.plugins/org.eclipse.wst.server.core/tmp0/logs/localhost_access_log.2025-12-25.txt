@@ -1,0 +1,11 @@
+127.0.0.1 - - [25/Dec/2025:11:21:59 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:11:21:59 +0530] "GET /DateServlet_1/servlet/com.itp.servlet.MyDateServlet HTTP/1.1" 404 811
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:11:22:58 +0530] "GET /DateServlet_1/first/ HTTP/1.1" 404 780
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:11:23:22 +0530] "GET /DateServlet_1/first HTTP/1.1" 200 58
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:11:23:27 +0530] "GET /DateServlet_1/first HTTP/1.1" 200 58
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:11:23:27 +0530] "GET /DateServlet_1/first HTTP/1.1" 200 58
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:11:23:31 +0530] "GET /DateServlet_1/first HTTP/1.1" 200 58
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:11:23:31 +0530] "GET /DateServlet_1/first HTTP/1.1" 200 58
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:11:23:34 +0530] "GET /DateServlet_1/first HTTP/1.1" 200 58
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:11:30:00 +0530] "GET /DateServlet_1/servlet/com.itp.servlet.MyDateServlet HTTP/1.1" 404 811
+0:0:0:0:0:0:0:1 - - [25/Dec/2025:11:30:12 +0530] "GET /DateServlet_1/first HTTP/1.1" 200 58

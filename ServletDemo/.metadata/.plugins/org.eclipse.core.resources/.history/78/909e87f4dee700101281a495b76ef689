@@ -1,0 +1,17 @@
+package com.itp.servlet;
+
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+
+
+@WebServlet("/FromServlet")
+public class FromServlet extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+       
+    
+    public FromServlet() {
+        super();
+        // TODO Auto-generated constructor stub
+    }
+
+}

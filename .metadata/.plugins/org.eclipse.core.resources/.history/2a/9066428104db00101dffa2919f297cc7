@@ -1,0 +1,24 @@
+package p1;
+
+import java.sql.Connection;
+import java.sql.Date;
+import java.sql.SQLException;
+import java.util.Scanner;
+
+import static utility.DBUtiltiy.getConnection;
+
+public class Prepared_batchupdate_txmngt {
+	public static void main(String arhs[]) {
+		
+	try(Scanner sc = new Scanner(System.in)){
+		Connection con = getConnection();
+		pst = con.prepareStatement(null);
+		
+		
+	}
+	catch(SQLException e)
+	{
+		e.printStackTrace();
+	}
+	}
+}

@@ -1,0 +1,29 @@
+package dao;
+
+import java.sql.Connection;
+import java.sql.SQLException;
+import java.util.List;
+import static utils.DBUtils.getConnection;
+
+import pojo.Employee;
+
+public class EmployeeDaoImpl implements IEmployeeDAO {
+	
+	private Connection con;//state
+	//constructor will be invoke exactly once by main()
+	public EmployeeDaoImpl () throws SQLException
+	{
+		//get Connection from DBUtils
+		con=getConnection();
+		String sql="select empid,name,salary,join_date from my_emp  where deptid=? and join_date between ? and ?";
+		ps=con.prepareStatement(sql);
+		System.out.println("emp dao created");
+	}
+
+	@Override
+	public List<Employee> getEmployeeDetails(String deptid, String begindate, String endDate) throws SQLException {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

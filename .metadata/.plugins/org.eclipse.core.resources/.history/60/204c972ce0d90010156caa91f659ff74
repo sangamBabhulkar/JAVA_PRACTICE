@@ -1,0 +1,22 @@
+package tester;
+
+import java.sql.SQLException;
+import java.util.Scanner;
+
+import dao.EmployeeDaoImpl;
+
+public class GetEmployeeDetailsTest {
+	public static void main(String args[])
+	{
+		try(Scanner sc = new Scanner(System.in)){
+			//creating single turn DAO class instance
+			EmployeeDaoImpl e = new EmployeeDaoImpl();
+			System.out.println("Enter details deptid,begindate,endDate(yyyy-mm-dd");
+			e.getEmployeeDetails(sc.next(), sc.next(), sc.next());
+			
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+}

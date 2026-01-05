@@ -1,0 +1,5 @@
+package dao;
+
+public interface IEmployeeDAO {
+		String addStudentDetails(Student e) throws SQLException;
+}
